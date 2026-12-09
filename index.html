@@ -535,7 +535,7 @@
 <div class="wrap">
   <header class="masthead">
     <div class="masthead-top">
-      <span class="masthead-badge"><span class="dot-live"></span> 2026.12.09(수) 장 대비 큐레이션</span>
+      <span class="masthead-badge"><span class="dot-live"></span> 2026.12.10(목) 장 대비 큐레이션</span>
       <span id="summary-count">기사 0건</span>
     </div>
     <h1 class="title">투자자들이 꼭 알아야 할 뉴스</h1>
@@ -620,152 +620,115 @@
 <script>
 const BASE_ARTICLES = [
   {
-    id: "b-payco-hyundaicard-hack",
+    id: "b-fomc-hike-dotplot",
     cat: "breaking",
-    title: "NHN페이코 606만 명·현대카드 가맹점주 80만 명 연쇄 개인정보 유출…경찰 수사·금감원 점검",
-    source: "국내 보안·금융 · 12.08",
-    impact: "NHN클라우드 해킹 여파(페이코 개인 570만·가맹점 36만 명)와 현대카드 비로그인 '적립률 조회' 페이지 유출(가맹점주 80만 명)이 동시 확인되며 금융·결제권 보안 경계감이 커졌습니다. 애프터마켓에서 싸이버원(+5.3%)·윈스테크넷(+5.2%)이 오른 반면 NHN(-2.16%~-3.1%)은 약세를 보였습니다.",
-    url: "https://www.fnnews.com/news/202612082045300822",
+    title: "美 연준 0.25%p 금리 인상(4.00~4.25%)·내년 2회 추가 인상 시사…한미 금리차 1.00%p 확대",
+    source: "연합뉴스·Reuters · 12.10(04:38 KST)",
+    impact: "연준이 만장일치(12-0)로 기준금리를 올리고 점도표상 내년 말 중간값을 4.6%로 높였습니다(18명 중 17명 인상 전망). 뉴욕 3대 지수는 다우 -0.42%·S&P500 -0.48%·나스닥 -0.34% 내렸으나, 미 10년물 국채금리는 4.939%(-6.88bp), 달러인덱스는 104.66(-0.06%)으로 진정됐습니다.",
+    url: "https://www.yna.co.kr/view/AKR20261210008700072",
     stocks: [
-      { name: "싸이버원", mkt: "KRX", dir: "pos", label: "장후 +5.3%", why: "금융·결제권 연쇄 유출 부각으로 보안관제 매수 유입" },
-      { name: "윈스테크넷", mkt: "KRX", dir: "pos", label: "장후 +5.2%", why: "네트워크 보안·양자내성암호 테마 연속 강세" },
-      { name: "지니언스·한싹", mkt: "KRX", dir: "pos", label: "보안수혜", why: "접근제어·망분리·인증 보안 솔루션 수요 확대 기대" },
-      { name: "NHN", mkt: "KRX", dir: "neg", label: "장후 약세", why: "페이코 606만 명 유출·금감원 현장점검으로 투자심리 부담" }
+      { name: "KB금융·신한지주", mkt: "KRX", dir: "pos", label: "고금리장기화", why: "한미 금리차 1.00%p 확대·긴축 기조 유지로 은행주 순이자마진 방어" },
+      { name: "삼성전자·SK하이닉스", mkt: "KRX", dir: "neu", label: "외인수급", why: "전일 외인 9,234억 순매도 후 미 국채금리 진정·반도체 강세에 따른 수급 회복 주목" },
+      { name: "바이오·성장주", mkt: "KRX", dir: "neg", label: "할인율부담", why: "2027년 추가 긴축 시사로 장기 성장주 밸류에이션 부담 지속" }
     ]
   },
   {
-    id: "b-msit-nvidia-airan",
+    id: "b-micron-buyback-semi",
     cat: "breaking",
-    title: "과기정통부·엔비디아 6G 'AI-RAN' MOU 체결…연세대 오픈허브 구축·2030년 500개 거점",
-    source: "과기정통부·전자신문 · 12.08",
-    impact: "엔비디아가 국내 지능형 기지국(AI-RAN) 연구장비를 첫 대규모 현물 지원하고 정부가 R&D·실증을 연계하기로 하면서 어제 애프터마켓에서 유캐스트(+16.09%)·에치에프알(+10.89%)·RFHIC(+5.11%·거래대금 357억) 등 통신장비·광통신 테마가 동반 급등했습니다.",
-    url: "https://www.etnews.com/20261208000108",
+    title: "마이크론(MU), 칩스법 자사주 매입 제한 만료로 $350억+ 매입 여력…주가 9%대 급등",
+    source: "GuruFocus·Newsis · 12.10",
+    impact: "미국 증시 하락 속에서도 칩스법 자사주 매입 제한(2년)이 풀린 마이크론이 9%대 급등하고 SOXX 반도체 ETF가 2%대 오르며 반도체 업종이 선방했습니다. 오늘 엔비디아 10-Q 제출 시한(07:30)과 브로드컴 실적 소화 여부가 국내 메모리 대형주 방향을 가를 변수입니다.",
+    url: "https://www.gurufocus.com/news/9248427/stocks-slip-after-fed-rate-hike-micron-mu-surges-nvidia-nvda-gains",
     stocks: [
-      { name: "유캐스트", mkt: "KRX", dir: "pos", label: "장후 +16.09%", why: "AI-RAN 생태계 협력 수혜 기대로 애프터마켓 급등" },
-      { name: "에치에프알", mkt: "KRX", dir: "pos", label: "장후 +10.89%", why: "5G/6G 통신장비·광전송 장비 대표주 강세" },
-      { name: "RFHIC", mkt: "KRX", dir: "pos", label: "거래대금 357억", why: "전력증폭기(GaN)·통신장비 수혜로 애프터마켓 +5.11%" },
-      { name: "케이엠더블유·쏠리드", mkt: "KRX", dir: "pos", label: "통신장비", why: "기지국 인프라 투자 확대 기대감 동반 유입" }
+      { name: "마이크론 (MU)", mkt: "US", dir: "pos", label: "+9%대 급등", why: "$350억 이상 자사주 매입 여력 확보 및 HBM 수요 부각" },
+      { name: "SK하이닉스·삼성전자", mkt: "KRX", dir: "pos", label: "동조기대", why: "전일 2~3%대 하락 후 미 메모리·반도체 강세에 따른 저가 매수 유입 기대" },
+      { name: "브로드컴 (AVGO)", mkt: "US", dir: "neu", label: "실적대기", why: "4분기 컨센서스(매출 $349억·EPS $3.83) 및 FY27 AI 가이던스 주목" }
     ]
   },
   {
-    id: "b-synopsys-q4-beat",
+    id: "b-dnd-metsera-cancel",
     cat: "breaking",
-    title: "시높시스(SNPS) 4분기 매출 $26.1억·EPS $4.42 어닝 서프라이즈…수주잔고 $140억",
-    source: "PRNewswire · 12.09(06:05 KST)",
-    impact: "미국 장 마감 직후 발표된 시높시스 4분기 실적과 FY2027 매출 가이던스($111.5억)가 모두 컨센서스를 웃돌고 수주잔고도 전분기 대비 $30억 늘었습니다. 오늘 밤 엔비디아 10-Q 시한과 내일 브로드컴 실적을 앞둔 AI 반도체 설계·검증 수요에 우호적 신호입니다.",
-    url: "https://www.prnewswire.com/news-releases/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026-302960900.html",
+    title: "디앤디파마텍, $5.86억(5억8,650만 달러) 경구용 비만약 기술이전 계약 해지 통지…장후 -9.6%",
+    source: "DART·뉴시스 · 12.09(17:01)",
+    impact: "디앤디파마텍이 화이자에 인수된 멧세라(Metsera)의 개발 의무 불이행을 이유로 계약 해지청구권 행사 통지를 공시했습니다. 기수령 계약금 $1,200만은 반환 의무가 없으나 해지 절차 진입 충격으로 애프터마켓에서 -9.6% 급락해 비만치료제 테마 변동성이 커졌습니다.",
+    url: "https://www.newsis.com/view/NISX20261209_0003902456",
     stocks: [
-      { name: "시높시스 (SNPS)", mkt: "US", dir: "pos", label: "실적 상회", why: "4Q 매출·EPS·FY27 가이던스 모두 예상치 상회" },
-      { name: "삼성전자·SK하이닉스", mkt: "KRX", dir: "pos", label: "수요확인", why: "AI 칩 설계·검증 투자 지속 확인으로 반도체 심리 지지" },
-      { name: "가온칩스·에이직랜드", mkt: "KRX", dir: "pos", label: "디자인하우스", why: "커스텀 AI 칩 설계·EDA 수요 확대 동반 관심" }
+      { name: "디앤디파마텍", mkt: "KRX", dir: "neg", label: "장후 -9.6%", why: "$5.86억 규모 경구용 비만약 계약 해지권 행사 통지 공시" },
+      { name: "한미약품·일동제약", mkt: "KRX", dir: "neu", label: "비만약테마", why: "국내 GLP-1·경구용 비만약 파이프라인 투자심리 동반 점검" }
     ]
   },
   {
-    id: "b-auto-dram-shortage",
+    id: "b-enchem-rehab",
     cat: "breaking",
-    title: "AI 데이터센터가 시장가 10배 웃돈…차량용 D램 품귀 '제2의 칩 대란' 비상",
-    source: "WSJ·머니투데이 · 12.08",
-    impact: "AI 기업들의 메모리 싹쓸이로 자동차용 D램 재고가 급감해 대당 추가 비용이 약 300달러에 달할 것이란 전망이 나왔습니다. GM·포드는 마이크론과 직계약에 나섰고 현대차·기아는 삼성전자 협력으로 방어 중이나 완성차·전장 원가 부담 우려가 커집니다.",
-    url: "https://www.mt.co.kr/world/2026/12/08/2026120814131720058",
+    title: "엔켐, 수원회생법원 회생절차 개시 신청 공시…전일 정규장 -15.60% 후 매매거래 정지",
+    source: "DART·전자신문 · 12.09(17:21)",
+    impact: "전환사채(CB) 250억 원 장내 매입·소각 미이행 등 유동성 압박 속에 엔켐이 장 마감 후 회생절차 개시를 신청하며 거래가 정지됐습니다. 2차전지 전해액 및 중소형 소재주 전반의 재무 건전성 경계감이 커질 수 있습니다.",
+    url: "https://www.etnews.com/20261209000497",
     stocks: [
-      { name: "삼성전자·SK하이닉스", mkt: "KRX", dir: "pos", label: "판가강세", why: "AI·차량용 메모리 공급 우위 및 가격 협상력 부각" },
-      { name: "현대차·기아", mkt: "KRX", dir: "neg", label: "원가변수", why: "차량용 D램 조달 비용 상승 및 수급 방어 부담" },
-      { name: "현대모비스·페스카로", mkt: "KRX", dir: "neu", label: "전장부품", why: "차량용 SW·제어기 부품 공급망 재편 여부 주시" }
+      { name: "엔켐", mkt: "KRX", dir: "neg", label: "거래정지", why: "12/9 17:21 회생절차 개시 신청 공시로 주권 매매거래 정지" },
+      { name: "동화기업·솔브레인", mkt: "KRX", dir: "neu", label: "전해액대체", why: "국내 전해액 공급망 재편 및 재무 안정성 차별화 부각 여부 주시" }
     ]
   },
   {
-    id: "b-daedong-ma-restructure",
-    cat: "breaking",
-    title: "'농슬라' 대동, 임원 보수 50% 삭감 비상경영…최대주주 지분(34.58%) 매각까지 저울질",
-    source: "매일경제·머니투데이 · 12.08",
-    impact: "북미 수요 둔화와 차입금 1조 660억 원 부담 속에 563억 유상증자·자회사 제주대동 매각 자문(삼일회계법인)에 이어 경영권 매각 가능성까지 열어두면서 어제 애프터마켓에서 대동(+6.71%)과 대동기어(+1.61%)가 상승했습니다.",
-    url: "https://www.mk.co.kr/news/business/12229220",
-    stocks: [
-      { name: "대동", mkt: "KRX", dir: "pos", label: "장후 +6.71%", why: "경영권 M&A 매물 거론 및 구조조정 의지 부각" },
-      { name: "대동기어", mkt: "KRX", dir: "pos", label: "장후 +1.61%", why: "모회사 경영권 매각설에 따른 관계사 동반 관심" },
-      { name: "TYM", mkt: "KRX", dir: "neu", label: "동종업계", why: "북미 농기계 업황 둔화 흐름 비교 점검 필요" }
-    ]
-  },
-  {
-    id: "s-fomc-us-rebound",
+    id: "s-skchem-ap-dart",
     cat: "summary",
-    title: "내일 새벽 4시 FOMC(25bp 인상 유력)·뉴욕증시 소프트웨어 주도 반등(다우 +0.6%·나스닥 +0.8%)",
-    source: "매크로·뉴욕증시 마감 · 12.09",
-    impact: "12월 10일 새벽 4시(KST) FOMC와 점도표·케빈 워시 의장 기자회견 경계 속에서도 MS·크라우드스트라이크·팔란티어 등 소프트웨어 강세로 뉴욕증시가 반등했습니다. 미 10년물 금리는 4.98%로 5%를 밑돌았고 원/달러 환율은 1,320.2원입니다.",
-    url: "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
+    title: "12/9 장후 주요 공시: SK케미칼 255억 자사주(200억 소각)·AP위성 210억 달 착륙선 수주",
+    source: "DART·딜사이트 · 12.09",
+    impact: "SK케미칼이 2028년까지 총 545억 소각 계획의 첫 단계로 255억 원 자사주 신탁계약(200억 전량 소각)을 공시해 장후 +5.90% 올랐고, AP위성은 항우연과 매출 대비 44% 규모(210.4억) 달 착륙선 장치 개발 계약을 맺어 장후 +8.7% 급등했습니다.",
+    url: "https://dealsite.co.kr/articles/174398",
     stocks: [
-      { name: "마이크로소프트 (MSFT)", mkt: "US", dir: "pos", label: "반등주도", why: "소프트웨어·클라우드 대형주 중심으로 뉴욕장 상승 견인" },
-      { name: "크라우드스트라이크 (CRWD)", mkt: "US", dir: "pos", label: "보안SW", why: "AI·보안 소프트웨어 매수세 유입으로 강세" },
-      { name: "테슬라 (TSLA)", mkt: "US", dir: "neg", label: "추가약세", why: "BNP파리바 투자의견 하향 여파로 이틀 연속 하락" },
-      { name: "KB금융·신한지주", mkt: "KRX", dir: "pos", label: "금리방어", why: "FOMC 25bp 인상 및 내일 국내 선물·옵션 만기일 대비 수급" }
+      { name: "SK케미칼", mkt: "KRX", dir: "pos", label: "장후 +5.90%", why: "255억 자사주 신탁(200억 소각) 및 2028년까지 총 545억 소각 발표" },
+      { name: "AP위성", mkt: "KRX", dir: "pos", label: "장후 +8.7%", why: "항우연 210.4억 원(매출의 44%) 달 착륙선 탑재컴퓨팅 장치 수주" },
+      { name: "에이디테크놀로지", mkt: "KRX", dir: "pos", label: "수주 274억", why: "주문형 반도체(ASIC) 274억 원 개발 수주 공시" }
     ]
   },
   {
-    id: "s-dart-1208",
+    id: "s-quadruple-witching-cpi",
     cat: "summary",
-    title: "12/8 장후 공시: 그리드위즈 24억 자사주+200억 출자, 남광토건 734억·멜콘 61억 수주",
-    source: "DART 공시 · 12.08",
-    impact: "그리드위즈(자사주 23.99억 취득·충전 운영법인 200억 출자), 남광토건(국도 42호선 733.8억 수주, 매출 31%), 멜콘(SK하이닉스향 61.1억 공급), 유니슨(해상풍력 75억 용역), SK시그넷(SK일렉링크 흡수합병) 등 개별 모멘텀 공시가 이어졌습니다.",
-    url: "https://www.fntoday.co.kr/news/articleView.html?idxno=404796",
+    title: "오늘(12/10) 국내 선물·옵션 동시 만기일 + 밤 10시 30분 미국 11월 CPI 발표 대기",
+    source: "시장 일정 · 12.10",
+    impact: "국내 증시는 분기 말 선물·옵션 동시 만기일('네 마녀의 날')과 코스피200 종목 교체가 겹쳐 동시호가 수급 변동성이 큽니다. 밤 22:30(KST)에는 연준의 추가 긴축 속도를 가늠할 미국 11월 소비자물가지수(CPI)가 발표됩니다.",
+    url: "https://sonmul.co.kr/news/2026-12-09",
     stocks: [
-      { name: "그리드위즈", mkt: "KRX", dir: "pos", label: "장후 +7.43%", why: "자사주 24억 취득 + 충전 운영 신설법인 200억 출자 공시" },
-      { name: "남광토건", mkt: "KRX", dir: "pos", label: "수주 734억", why: "매출 대비 31.07% 규모 도로건설공사 수주 공시" },
-      { name: "멜콘", mkt: "KRX", dir: "pos", label: "장후 +1.69%", why: "SK하이닉스와 61.1억 초정밀 정제제어시스템 공급계약" },
-      { name: "유니슨", mkt: "KRX", dir: "pos", label: "장후 +1.33%", why: "한빛해상풍력 75억(매출 18.6%) 조기업무 용역 수주" }
+      { name: "코스피200 대형주", mkt: "KRX", dir: "neu", label: "만기변동성", why: "프로그램 매수·매도 차익거래 및 리밸런싱 물량 집중" },
+      { name: "원/달러 환율", mkt: "FX", dir: "neu", label: "1,319.9원 마감", why: "FOMC 소화 후 밤 11월 CPI 결과에 따라 1,320원대 안착 여부 결정" }
     ]
   },
   {
-    id: "s-trump-tariff-shutdown",
+    id: "s-rail-strike-averted",
     cat: "summary",
-    title: "트럼프, G20(14~15일) 앞두고 최대 300% 관세 위협 재점화 + 11일 美 셧다운 시한 경계",
-    source: "대외·정치 변수 · 12.08~09",
-    impact: "미국 내 공장 미보유 외국 기업에 대한 고율 관세 압박과 11일 미 의회 예산안 시한(셧다운 시 주둔군 지원 중단 경고)이 겹쳤습니다. 대미 수출 비중이 큰 자동차·반도체는 변동성, 미국 현지 공장 보유·방산주는 차별화가 예상됩니다.",
-    url: "https://n.news.naver.com/article/005/0001889418?type=editn&cds=news_edit",
+    title: "철도 노사, 총파업 9시간 전 극적 잠정 합의…오늘(10일) KTX·수도권 전철 정상 운행",
+    source: "연합뉴스 · 12.10(00:54)",
+    impact: "코레일과 철도노조가 9일 밤 23시 55분경 안전인력 충원·승진제도 개선 등에 잠정 합의해 10일 오전 9시 예고됐던 무기한 총파업을 유보했습니다. 물류 차질 및 출퇴근 대란 우려가 해소되며 시멘트·철강 등 내륙 화물 관련주 부담도 덜었습니다.",
+    url: "https://www.yna.co.kr/view/AKR20261210000251063",
     stocks: [
-      { name: "현대차·기아", mkt: "KRX", dir: "neu", label: "관세변수", why: "미국 현지 생산 확대 vs 국내 수출 물량 관세 압박 병존" },
-      { name: "HD현대일렉트릭", mkt: "KRX", dir: "pos", label: "현지생산", why: "미국 앨라배마 현지 공장 보유로 관세 리스크 회피" },
-      { name: "한화에어로스페이스", mkt: "KRX", dir: "pos", label: "방산", why: "주둔군 지원·안보 불확실성 속 방산주 방어력 부각" }
+      { name: "현대로템·대아티아이", mkt: "KRX", dir: "neu", label: "파업유보", why: "코레일·SR 통합 후 첫 파업 위기 해소 및 안전인력·인프라 합의" },
+      { name: "한일시멘트·쌍용C&E", mkt: "KRX", dir: "pos", label: "물류정상", why: "철도 화물 운송 중단 리스크 해소로 출하 차질 우려 완화" }
     ]
   },
   {
-    id: "a-kr-1208-up",
+    id: "a-kr-1209-up",
     cat: "after",
-    title: "[국내 장후 +5%↑] 유캐스트(+16.09%)·에치에프알(+10.89%)·그리드위즈(+7.43%)·대동(+6.71%)·싸이버원(+5.3%)·윈스테크넷(+5.2%)·RFHIC(+5.11%)·코오롱(+5.01%)",
-    source: "12.08 애프터마켓 · ±5%↑ & 거래대금 1억↑",
-    impact: "뚜렷한 뉴스·공시를 동반해 +5% 이상 오른 종목들입니다. 과기정통부-엔비디아 AI-RAN MOU(유캐스트·에치에프알·RFHIC 거래대금 357억), 자사주·출자 공시(그리드위즈), M&A 매각설(대동), 금융권 해킹(싸이버원·윈스테크넷), 지주사 수혜(코오롱 18억)가 집중됐습니다.",
-    url: "https://tomorrowsnews.co.kr/market/2026-12-08/",
+    title: "[국내 장후 +5%↑] AP위성(+8.7%)·SK케미칼(+5.90%·거래대금 20억)",
+    source: "12.09 애프터마켓 · ±5%↑ & 거래대금 1억↑",
+    impact: "12월 9일 장 마감 후 뚜렷한 공시를 동반해 +5% 이상 오른 핵심 종목입니다. AP위성은 항우연 210억 원대(매출 대비 44%) 달 착륙선 개발 계약, SK케미칼은 255억 원 자사주 신탁(200억 소각) 공시로 강세를 보였습니다.",
+    url: "https://dealsite.co.kr/articles/174398",
     stocks: [
-      { name: "유캐스트·에치에프알", mkt: "KRX", dir: "pos", label: "+10.9~16.1%", why: "과기정통부·엔비디아 AI-RAN MOU 소식에 5G/6G 급등" },
-      { name: "RFHIC", mkt: "KRX", dir: "pos", label: "+5.11% (357억)", why: "AI-RAN 수혜 속 애프터마켓 거래대금 357억 원 집중" },
-      { name: "그리드위즈·대동", mkt: "KRX", dir: "pos", label: "+6.7~7.4%", why: "자사주·출자 공시(그리드위즈), 경영권 매각설(대동)" },
-      { name: "싸이버원·윈스테크넷·코오롱", mkt: "KRX", dir: "pos", label: "+5.0~5.3%", why: "금융권 해킹 보안주 부각 및 지주사 수혜(코오롱 18억)" }
+      { name: "AP위성", mkt: "KRX", dir: "pos", label: "장후 +8.7%", why: "한국항공우주연구원 210.4억 원 달 착륙선 장치 개발 계약" },
+      { name: "SK케미칼", mkt: "KRX", dir: "pos", label: "장후 +5.90%", why: "255억 자사주 신탁(200억 소각) 및 545억 중장기 소각 계획(거래대금 20억)" }
     ]
   },
   {
-    id: "a-kr-us-1208-other",
+    id: "a-kr-us-1209-down",
     cat: "after",
-    title: "[국내 하락 & 미국 장후] 국내 -5%↓ 급락주 없음(NHN -2.16~-3.1% 약세), 美 시높시스 4Q 실적 상회",
-    source: "12.08~09 애프터마켓 · 외신",
-    impact: "국내 애프터마켓에서 -5% 이상·거래대금 1억 원 이상 하락 종목은 없었으나, 페이코 606만 명 개인정보 유출 여파로 NHN(-2.16%~-3.1%)이 약세를 보였습니다. 미국에서는 12/8 장 마감 직후 시높시스(SNPS)가 4분기 매출·EPS 컨센서스를 웃도는 호실적을 발표했습니다.",
-    url: "https://stock-com-story.tistory.com/1218",
+    title: "[국내 장후 -5%↓ & 미국] 디앤디파마텍(-9.6%)·엔켐(회생신청 거래정지), 美 마이크론(+9%대)",
+    source: "12.09~10 애프터마켓 · 공시·외신",
+    impact: "국내 장후에서는 디앤디파마텍이 5억 8,650만 달러 비만약 기술이전 계약 해지 통지 공시로 -9.6% 급락했고, 엔켐은 회생절차 개시 신청 공시(17:21)로 매매거래가 정지됐습니다. 미국 정규장에서는 마이크론(MU)이 칩스법 자사주 매입 제한 만료로 9%대 급등했습니다.",
+    url: "https://www.newsis.com/view/NISX20261209_0003902456",
     stocks: [
-      { name: "NHN", mkt: "KRX", dir: "neg", label: "장후 -2.16~-3.1%", why: "NHN페이코 606만 명 개인정보 유출 및 금감원 점검" },
-      { name: "시높시스 (SNPS)", mkt: "US", dir: "pos", label: "4Q 어닝비트", why: "매출 $26.1억·EPS $4.42·수주잔고 $140억 기록" },
-      { name: "테슬라 (TSLA)", mkt: "US", dir: "neg", label: "정규장 약세", why: "BNP파리바 투자의견 하향 여파 지속" }
-    ]
-  },
-  {
-    id: "k-lg-cyber-insurance",
-    cat: "kakao",
-    title: "[단독] 공장 멈춘 LG엔솔, KB손보에 500억 사이버보험 가입",
-    source: "서울경제 (카톡방) · 12.08",
-    impact: "사이버 공격으로 15개 공장을 멈췄던 LG에너지솔루션(하루 매출 추산 1,048억 원)이 KB손보 사이버종합보험에 500억 원 한도로 가입한 사실이 확인됐습니다. 해킹에 따른 생산중단(기업 휴지 손해) 보험금 지급 첫 사례가 될지 주목되며, 국내 사이버종합보험 가입률이 6.9%에 그쳐 연쇄 해킹·개인정보위 제도 개편과 맞물린 사이버보험·보안 투자 확대가 부각됩니다.",
-    url: "https://v.daum.net/v/20261208174450541",
-    stocks: [
-      { name: "LG에너지솔루션", mkt: "KRX", dir: "neu", label: "손실방어", why: "500억 한도로 사흘 셧다운 추산 손실(3,144억) 일부 보전 가능성" },
-      { name: "KB금융 (KB손보)", mkt: "KRX", dir: "neu", label: "지급·신계약", why: "500억 한도 지급 부담 vs 국내 사이버종합보험 시장 확대 수혜" },
-      { name: "삼성화재·DB손해보험", mkt: "KRX", dir: "pos", label: "보험확대", why: "기업 휴지·사이버종합보험 가입률(6.9%) 상승 및 단체보험 개편 기대" },
-      { name: "싸이버원·지니언스", mkt: "KRX", dir: "pos", label: "보안투자", why: "보안 의무화 및 시스템 복구·관제 투자 확대 동반 수혜" }
+      { name: "디앤디파마텍", mkt: "KRX", dir: "neg", label: "장후 -9.6%", why: "멧세라 상대 5억 8,650만 달러 경구용 비만약 계약 해지 통지" },
+      { name: "엔켐", mkt: "KRX", dir: "neg", label: "거래정지", why: "수원회생법원 회생절차 개시 신청 공시" },
+      { name: "마이크론 (MU)", mkt: "US", dir: "pos", label: "정규장 +9%대", why: "칩스법 자사주 매입 제한 만료($350억+ 매입 여력)" }
     ]
   }
 ];
