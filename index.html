@@ -654,8 +654,33 @@ const BASE_ARTICLES = [
     url: "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
     stocks: [
       { name: "엔비디아 (NVDA)·브로드컴 (AVGO)", mkt: "US", dir: "pos", label: "+3.0%·+1.8%", why: "전일 급락(-4.6%·-2.7%) 되돌림 및 거부권 기대·마이클 버리 매수" },
-      { name: "삼성전자·SK하이닉스", mkt: "KRX", dir: "pos", label: "SOX +1.17% 우호", why: "간밤 필라델피아 반도체지수 반등(9,775.89) 및 수출규제 완화 기대" },
-      { name: "유니온·동국알앤에스", mkt: "KRX", dir: "neu", label: "희토류 변수", why: "로이터 중국 희토류 전면 수출 금지 검토 보도에 따른 변동성 경계" }
+      { name: "삼성전자·SK하이닉스", mkt: "KRX", dir: "pos", label: "SOX +1.17% 우호", why: "간밤 필라델피아 반도체지수 반등(9,775.89) 및 수출규제 완화 기대" }
+    ]
+  },
+  {
+    id: "b-china-rare-earth-1224",
+    cat: "breaking",
+    title: "[로이터 단독] 中, 美 반도체 규제 법안에 맞서 희토류 전면 수출 금지·외국 장비 역외 통제 확대 검토",
+    source: "Reuters·연합뉴스·한겨레·머니투데이 · 12.23",
+    impact: "로이터통신은 소식통을 인용해 중국이 미국의 대중 AI 반도체 수출통제법안에 대한 보복으로 희토류 전면 수출 금지와 중국산 희토류 함유 외국산 반도체 제조장비(ASML 등)까지 통제하는 방안을 검토 중이라고 보도했습니다. 2025년 10월 발표 후 유예했던 역외 수출통제의 유예 시한이 내년 1월 10일 만료돼 공급망 긴장이 커질 수 있습니다.",
+    url: "https://www.yna.co.kr/view/AKR20261223171500083",
+    stocks: [
+      { name: "유니온·유니온머티리얼", mkt: "KRX", dir: "pos", label: "희토류 대체재", why: "중국 희토류 전면 수출 금지 및 1월 10일 유예 만료 경계" },
+      { name: "동국알앤에스·티플랙스", mkt: "KRX", dir: "pos", label: "희토류 테마 수급", why: "중희토류·영구자석 수출통제 확대 검토 보도" },
+      { name: "ASML·반도체 장비주", mkt: "US", dir: "neg", label: "공급망 리스크", why: "중국산 희토류 함유 외국산 장비 역외 통제 가능성" }
+    ]
+  },
+  {
+    id: "b-skc-absolics-patent-1224",
+    cat: "breaking",
+    title: "유리 기판 ‘깨짐’ 잡았다…SKC 앱솔릭스, 美 핵심 공정 특허(US 12,842,354 B2) 등록",
+    source: "한국신용신문·USPTO · 12.23",
+    impact: "SKC 자회사 앱솔릭스가 미국 특허청(USPTO)에 유리 기판 가장자리 구조와 절연층 배치를 최적화해 깨짐 현상을 막는 차세대 패키징 기판 특허(US 12,842,354 B2)를 등록했습니다. 조지아 1공장 상업화를 앞두고 모회사 유증 3,731억 원과 미국 CHIPS Act 보조금 1억 7,500만 달러(약 2,450억 원)를 바탕으로 양산 속도가 빨라지고 있습니다.",
+    url: "https://www.creditnews.kr/news/articleView.html?idxno=34153",
+    stocks: [
+      { name: "SKC", mkt: "KRX", dir: "pos", label: "핵심 IP 선점", why: "자회사 앱솔릭스 유리 기판 깨짐 방지 미국 공정 특허 최종 등록" },
+      { name: "필옵틱스·켐트로닉스·와이씨켐", mkt: "KRX", dir: "pos", label: "유리기판 밸류체인", why: "조지아 1공장 상업화·수율 개선 기대 및 IP 진입장벽 강화" },
+      { name: "삼성전기·LG이노텍", mkt: "KRX", dir: "neu", label: "경쟁 심화 주목", why: "2026~2027년 유리 기판 양산 경쟁 속 앱솔릭스 특허 선점" }
     ]
   },
   {
